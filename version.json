@@ -1,19 +1,17 @@
-
 {
-  "version": "1.0.125",
-  "download_url": "https://github.com/Abanoob16/technology-pos-updates/releases/download/v1.0.125/TechnologyPOS_Setup_1.0.125_online.exe",
-  "asset_api_url": "https://api.github.com/repos/Abanoob16/technology-pos-updates/releases/assets/934318577",
+  "version": "1.0.128",
+  "download_url": "https://github.com/Abanoob16/technology-pos-updates/releases/download/v1.0.128/TechnologyPOS_Setup_1.0.128_online.exe",
+  "asset_api_url": "",
   "mandatory": false,
   "notes": [
-    "إصدار جديد من Technology POS 1.0.125",
-    "إعادة تنظيم وتحسين ترتيب العناصر داخل شاشة الأصناف",
-    "تحسين تخطيط شاشة المبيعات وتوزيع عناصرها",
-    "تصحيح اتجاه عرض العناصر داخل شاشتي الأصناف والمبيعات من اليسار إلى اليمين",
-    "تحسين محاذاة أسماء الأصناف والباركود والبيانات داخل الجداول",
-    "تحسين تناسق عرض البيانات وسهولة القراءة",
-    "تحسين تجربة الاستخدام والتنقل داخل الشاشات",
+    "إصدار جديد من Technology POS 1.0.128",
     "تحسينات عامة على واجهات البرنامج",
-    "إصلاحات وتحسينات في الأداء والاستقرار"
+    "تحسين تجربة الاستخدام والتنقل داخل الشاشات",
+    "تحسينات في شاشات المبيعات والمشتريات والأصناف",
+    "تحسينات في التقارير وإدارة المخزون",
+    "تحسينات في مزامنة البيانات",
+    "تحسينات في حماية البيانات",
+    "إصلاحات وتحسينات عامة في الأداء والاستقرار"
   ],
-  "sha256": "c42a3ca407a6a795e876d29d41bd21918331b39b04bc1ab799a196127cb83386"
+  "sha256": "d228bddf8758f5fb41abf29303b73abef68cef9ade9e47dae73499179b0fadb1"
 }
